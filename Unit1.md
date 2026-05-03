@@ -1,6 +1,7 @@
 #  UNIT – I: COURSE INTRODUCTION & HUMAN ASPIRATIONS 
 
 ---
+## **Video link : https://drive.google.com/file/d/18LNu0iWQRGM1--yQ90XteMYhxY5gKLzt/view?usp=sharing**
 
 ## 🔹 **1. Purpose and Motivation for the Course**
 
