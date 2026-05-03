@@ -1,6 +1,7 @@
 # **UNIT – IV: HARMONY IN NATURE & EXISTENCE**
 
 ---
+## **Video Link:https://drive.google.com/file/d/1Xfyrw_apmLiFIHZ9dK-YPnmdTc9LTN8m/view?usp=sharing**
 
 ## 🔹 **18. Understanding Harmony in Nature**
 
@@ -270,7 +271,3 @@ Harmony exists at all levels:
 * Discuss environmental problems and solutions.
 
 ---
-
-
-
-Just say: **“Unit 5”** and we proceed.
