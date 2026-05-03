@@ -420,3 +420,87 @@ Living in balance and peaceful coexistence with everything.
 * Discuss responsible living and co-existence.
 
 ---
+Good question — this is an **important exam concept from Unit-1** and often asked.
+
+---
+
+## 8.SVDD, SSDD, SSSS
+
+These represent **different ways people make decisions or judge things** in life.
+
+---
+
+## 🔹 **1. SVDD (Sensation → Vritti → Desire → Decision)**
+
+### **Meaning:**
+
+* Decisions are based on **sensations (body-based feelings)**.
+
+### **Explanation:**
+
+* We get a sensation (like taste, comfort, pleasure).
+* That creates a desire.
+* Then we decide based on that desire.
+
+### **Simple Idea:**
+
+* “I feel like doing it, so I do it.”
+
+### **Example:**
+
+* Eating junk food just because it tastes good.
+
+---
+
+## 🔹 **2. SSDD (Sensation → Sensation → Desire → Decision)**
+
+### **Meaning:**
+
+* Decisions are based on **repeated sensations or habits**.
+
+### **Explanation:**
+
+* We keep repeating something because it gives pleasure.
+* This becomes a habit.
+* Then decisions are made automatically.
+
+### **Simple Idea:**
+
+* “I am used to it, so I keep doing it.”
+
+### **Example:**
+
+* Watching phone continuously because of habit.
+
+---
+
+## 🔹 **3. SSSS (Self → Self → Self → Self)**
+
+### **Meaning:**
+
+* Decisions are based on **self-understanding (natural acceptance)**.
+
+### **Explanation:**
+
+* You check within yourself:
+
+  * Is it right?
+  * Is it good for me and others?
+* Then you decide based on understanding.
+
+### **Simple Idea:**
+
+* “I understand it is right, so I do it.”
+
+---
+
+## 🔹 **Key Difference**
+
+| Type | Basis              | Nature                 |
+| ---- | ------------------ | ---------------------- |
+| SVDD | Sensation          | Temporary, unstable    |
+| SSDD | Habit/Sensation    | Mechanical, repetitive |
+| SSSS | Self-understanding | Correct, stable        |
+
+
+
